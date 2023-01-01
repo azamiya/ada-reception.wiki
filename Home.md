@@ -1,4 +1,7 @@
 # References
 
+## [SvelteKit を使った静的サイトへのデプロイ](https://qiita.com/ryotaro76/items/15c8f56b30eca0cd0ba0)
+> 先日、以下の投稿で、SvelteKitを使いましたが、今回は実際に静的サイトとしてデプロイするための準備について記載します。
+
 ## [GitHub Pages](https://github.com/sveltejs/kit/tree/master/packages/adapter-static#github-pages)
-When building for GitHub Pages, make sure to update [paths.base](https://kit.svelte.dev/docs/configuration#paths) to match your repo name, since the site will be served from https://your-username.github.io/your-repo-name rather than from the root.
+> When building for GitHub Pages, make sure to update [paths.base](https://kit.svelte.dev/docs/configuration#paths) to match your repo name, since the site will be served from https://your-username.github.io/your-repo-name rather than from the root.
