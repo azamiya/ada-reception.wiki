@@ -8,3 +8,5 @@
 
 ## [sveltekit-gh-pages](https://github.com/metonym/sveltekit-gh-pages)
 > Minimal [SvelteKit](https://kit.svelte.dev/) set-up made deployable to [GitHub Pages](https://metonym.github.io/sveltekit-gh-pages/).
+
+## [Get started with Tailwind CSS](https://tailwindcss.com/docs/installation/using-postcss)
