@@ -10,3 +10,5 @@
 > Minimal [SvelteKit](https://kit.svelte.dev/) set-up made deployable to [GitHub Pages](https://metonym.github.io/sveltekit-gh-pages/).
 
 ## [Get started with Tailwind CSS](https://tailwindcss.com/docs/installation/using-postcss)
+> Tailwind CSS works by scanning all of your HTML files, JavaScript components, and any other templates for class names, generating the corresponding styles and then writing them to a static CSS file.
+
